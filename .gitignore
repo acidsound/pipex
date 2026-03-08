@@ -1,0 +1,4 @@
+.pipex/
+.pipe/
+__pycache__/
+*.pyc
